@@ -333,7 +333,7 @@ a:focus-visible, button:focus-visible {
     height: 190px;
     background:
         linear-gradient(rgba(10, 123, 148, .25), rgba(10, 123, 148, .55)),
-        url("assets/niujins.jpg") center / cover,
+        url("assets/pixel-bg.jpg") center / cover,
         #0a7b94;
 }
 
