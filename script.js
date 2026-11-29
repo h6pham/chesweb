@@ -4,52 +4,14 @@ const profile = {
     university: "Universitas Budi Luhur",
     major: "Teknik Informatika",
     email: "binaufals09@gmail.com",
-
-    bio: "bikin web untuk matakuliah Cyberpreneurship.",
-
-    photo: "assets/pasfoto.jpg"
+    bio: "No bio yet.",
+    photo: "assets/my foto.jpg"
 };
-
-
-// =====================================
-// 2. DATA MATA KULIAH
-// =====================================
 
 const course = {
     name: "Cyberpreneurship",
     lecturer: "Materi Perkuliahan"
 };
-
-
-// =====================================
-// 3. DATA ARSIP RANGKUMAN
-// =====================================
-
-// TAMBAHKAN RANGKUMAN BARU DI BAGIAN INI.
-//
-// Contoh:
-// {
-//     id: 3,
-//     title: "Pertemuan 3 - Judul Materi",
-//     description: "Deskripsi singkat materi",
-//     date: "11 November 2026",
-//     content: `
-//     Isi rangkuman materi di sini.
-//
-//     Bisa membuat paragraf baru dengan Enter.
-//
-//     Bisa menambahkan poin-poin:
-//     - Poin pertama
-//     - Poin kedua
-//     `,
-//     file: "assets/dokumen/materi-3.pdf"
-// }
-//
-// Jika tidak ada dokumen, gunakan:
-// file: ""
-//
-// =====================================
-
 
 const materials = [
     {
@@ -380,22 +342,130 @@ Kesimpulan
 Affiliate marketing adalah bisnis online dengan mempromosikan produk orang lain untuk mendapatkan komisi. Bisnis ini memiliki modal kecil karena tidak membutuhkan stok barang maupun pengiriman produk.
         `,
         file: ""
-    }
-];
+    },
 
-// =====================================
-// 4. ELEMENT SELECTOR
-// =====================================
+    {
+        id: 10,
+        title: "Pertemuan 10 - Toko Online",
+        description: "Rangkuman mengenai tentang Toko Online",
+        date: "Pertemuan 10",
+        content: `
+1. Pengertian Toko Online
+Toko online adalah tempat berjualan melalui internet yang memungkinkan penjual dan pembeli melakukan transaksi tanpa harus bertemu secara langsung. Produk yang dijual beragam, mulai dari pakaian, elektronik, kosmetik, hingga kebutuhan rumah tangga.
+
+Kelebihan toko online:
+- Menghemat biaya operasional karena tidak membutuhkan toko fisik.
+- Dapat dikelola kapan saja dan dari mana saja.
+- Produk dapat dilihat pelanggan selama 24 jam.
+- Jangkauan pemasaran lebih luas hingga luar negeri.
+- Mempermudah proses transaksi jual beli.
+
+Kekurangan toko online:
+- Membutuhkan keahlian untuk membuat dan mengelolanya.
+- Hanya dapat diakses oleh orang yang memiliki internet.
+- Berisiko terjadi penipuan online.
+- Terdapat biaya tambahan untuk pengiriman barang.
+
+2. Tahapan Pembelian Secara Online
+Proses transaksi di toko online umumnya melalui lima tahapan:
+1. Memilih barang: Pembeli menentukan produk dan memberikan alamat pengiriman.
+2. Rekap pesanan: Penjual mencatat pesanan dan menghitung total pembayaran beserta ongkir.
+3. Pembayaran: Pembeli mentransfer uang sesuai jumlah yang ditentukan.
+4. Konfirmasi pembayaran: Pembeli mengirimkan bukti transfer kepada penjual.
+5. Pengiriman barang: Penjual mengirimkan pesanan melalui jasa ekspedisi dan memberikan nomor resi.
+
+3. Cara Membuat Toko Online
+Terdapat tiga cara untuk menjalankan toko online:
+- Website: Membuat toko sendiri menggunakan domain dan CMS seperti WordPress, WooCommerce, atau OpenCart. Tampilannya lebih profesional dan dapat diatur sendiri.
+- Marketplace: Berjualan melalui platform seperti Shopee, Tokopedia, Bukalapak, dan Lazada dengan proses pendaftaran yang mudah.
+- Social Media: Memanfaatkan Instagram dan Facebook dengan mengunggah foto produk, harga, deskripsi, serta kontak penjual.
+
+4. Reseller dan Dropship
+Reseller adalah penjual yang membeli produk dari supplier untuk dijual kembali kepada konsumen. Reseller harus memiliki stok barang sendiri.
+
+Kelebihan:
+- Mengetahui jumlah stok barang.
+- Dapat menjelaskan kondisi produk secara detail.
+- Bisa melayani pembeli secara online maupun offline.
+- Berpeluang mendapatkan keuntungan lebih besar.
+
+Kekurangan:
+- Membutuhkan modal untuk membeli stok.
+- Harus mengurus pengemasan dan pengiriman barang.
+
+Dropship adalah sistem penjualan ketika penjual tidak perlu menyimpan stok barang. Pesanan diteruskan kepada supplier, kemudian supplier mengirimkan barang langsung kepada konsumen atas nama dropshipper.
+
+Kelebihan:
+- Tidak membutuhkan modal untuk stok barang.
+- Tidak perlu mengurus pengemasan.
+- Bisa dilakukan kapan saja dan dari mana saja.
+- Dapat menjual berbagai jenis produk.
+
+Kekurangan:
+- Harus berkomunikasi dengan supplier dan konsumen.
+- Informasi stok barang terkadang tidak selalu diperbarui.
+- Tidak mengetahui kondisi produk secara langsung.
+
+5. Metode Pembayaran dan Pengiriman
+Metode pembayaran toko online:
+- Cash On Delivery (COD).
+- Transfer bank.
+- Kartu kredit.
+- Online Payment Processor.
+- Western Union.
+- Cek.
+- E-wallet (dompet digital).
+
+Jasa pengiriman barang:
+- Pos Indonesia.
+- JNE.
+- Wahana.
+- J&T.
+- GoSend.
+- Grab Express.
+Pemilihan metode pembayaran dan jasa pengiriman bertujuan mempermudah transaksi serta memastikan barang sampai kepada pembeli.
+
+6. Marketplace
+Marketplace adalah platform internet yang mempertemukan penjual dan pembeli untuk melakukan transaksi jual beli.
+
+Kelebihan marketplace:
+- Mudah digunakan, termasuk bagi pemula.
+- Memiliki fitur lengkap seperti pilihan ekspedisi dan perhitungan ongkir otomatis.
+- Dapat digunakan secara gratis untuk fitur dasar.
+- Lebih dipercaya karena memiliki ulasan dan penilaian pelanggan.
+- Menggunakan rekening bersama untuk meningkatkan keamanan transaksi.
+- Memiliki banyak pengunjung sehingga penjual lebih mudah mendapatkan pembeli.
+Kekurangan marketplace:
+- Terjadi persaingan harga antarpenjual.
+- Pembeli mudah berpindah ke toko lain.
+- Penjual tidak memiliki kendali penuh terhadap tampilan dan aturan toko.
+Contoh marketplace: Tokopedia, Shopee, Bukalapak, dan Lazada.
+
+7. Tips Mengelola Toko Online
+Agar toko online dapat berkembang dan menarik pelanggan, beberapa hal yang perlu diperhatikan adalah:
+1. Menampilkan informasi toko dan kontak yang jelas.
+2. Mengoptimalkan SEO agar toko mudah ditemukan melalui Google.
+3. Membangun kepercayaan pelanggan.
+4. Memperbarui produk secara berkala.
+5. Memberikan deskripsi produk yang lengkap.
+6. Menggunakan foto produk yang jelas dan menarik.
+7. Membuat tampilan toko profesional dan mudah diakses.
+8. Menyediakan beberapa pilihan komunikasi dengan pelanggan.
+9. Menawarkan beberapa pilihan jasa pengiriman.
+10. Melakukan promosi melalui media sosial, email marketing, dan iklan.
+11. Memberikan pelayanan pelanggan yang cepat dan sopan.
+12. Menyediakan beberapa pilihan rekening pembayaran.
+
+Kesimpulan
+Toko online merupakan salah satu peluang bisnis digital yang dapat menghasilkan pendapatan melalui internet. Bisnis ini memiliki keunggulan dari segi biaya, waktu, dan jangkauan pemasaran dibandingkan toko fisik. Untuk memulainya, seseorang dapat menggunakan website, marketplace, atau media sosial dengan menerapkan sistem reseller maupun dropship. Agar bisnis berkembang, penjual perlu memperhatikan kualitas produk, kepercayaan pelanggan, pelayanan, dan strategi promosi.
+        `,
+        file: ""
+    },
+];
 
 const $ = id => document.getElementById(id);
 
-
-// =====================================
-// 5. PROFILE RENDER
-// =====================================
-
 function renderProfile() {
-
     $("profileDisplayName").textContent = profile.name;
     $("profileName").textContent = profile.name;
     $("profileNim").textContent = profile.nim;
@@ -403,45 +473,22 @@ function renderProfile() {
     $("profileMajor").textContent = profile.major;
     $("profileEmail").textContent = profile.email;
     $("profileBio").textContent = profile.bio;
-
     $("profilePhoto").src = profile.photo;
-
     $("profilePhoto").alt = "Foto " + profile.name;
-
 }
-
-
-// =====================================
-// 6. COURSE RENDER
-// =====================================
 
 function renderCourse() {
-
     $("courseTitle").textContent = course.name;
-
     $("courseLecturer").textContent = course.lecturer;
-
 }
 
-
-// =====================================
-// 7. MATERIAL RENDER
-// =====================================
-
 function renderMaterials() {
-
     const container = $("materialsList");
-
     container.replaceChildren();
-
     $("totalMaterials").textContent = materials.length;
 
-    // Jika belum ada rangkuman
-
     if (materials.length === 0) {
-
         const empty = document.createElement("div");
-
         empty.className = "empty-card";
 
         const icon = document.createElement("div");
@@ -451,405 +498,188 @@ function renderMaterials() {
         title.textContent = "Belum Ada Rangkuman";
 
         const description = document.createElement("p");
-        description.textContent =
-            "Rangkuman materi belum tersedia.";
+        description.textContent = "Rangkuman materi belum tersedia.";
 
         empty.append(icon, title, description);
-
         container.append(empty);
-
         return;
     }
 
-
-    // Tampilkan seluruh rangkuman
-
     materials.forEach(material => {
-
         const card = document.createElement("article");
-
         card.className = "material-card";
 
-
-        // Icon
-
         const icon = document.createElement("div");
-
         icon.className = "material-icon";
-
         icon.textContent = "▤";
 
-
-        // Informasi materi
-
         const info = document.createElement("div");
-
         info.className = "material-info";
 
-
         const title = document.createElement("h3");
-
         title.textContent = material.title;
 
-
         const description = document.createElement("p");
-
         description.textContent = material.description;
-
 
         info.append(title, description);
 
-
-        // Tanggal
-
         const date = document.createElement("div");
-
         date.className = "material-date";
-
         date.textContent = material.date;
 
-
-        // Tombol baca
-
         const button = document.createElement("button");
-
         button.className = "read-button";
-
         button.textContent = "Baca Rangkuman →";
-
         button.type = "button";
-
-        button.addEventListener("click", () => {
-
-            viewMaterial(material.id);
-
-        });
-
+        button.addEventListener("click", () => viewMaterial(material.id));
 
         card.append(icon, info, date, button);
-
         container.append(card);
-
     });
-
 }
 
-
-// =====================================
-// 8. VIEW MATERIAL
-// =====================================
-
 function viewMaterial(id) {
-
     const material = materials.find(item => item.id === id);
-
     if (!material) return;
-
 
     $("detailTitle").textContent = material.title;
 
-
     const container = $("detailContent");
-
     container.replaceChildren();
 
-
-    // Informasi tanggal
-
     const meta = document.createElement("div");
-
     meta.className = "detail-meta";
-
     meta.textContent = material.date;
 
-
-    // Deskripsi
-
     const description = document.createElement("div");
-
     description.className = "detail-description";
-
     description.textContent = material.description;
 
-
-    // Heading rangkuman
-
     const heading = document.createElement("h3");
-
     heading.textContent = "Rangkuman Materi";
 
-
-    // Isi rangkuman
-
     const summary = document.createElement("div");
-
     summary.className = "summary-content";
 
-
-    // Pisahkan teks berdasarkan baris kosong
-
-    const paragraphs = material.content
+    material.content
         .trim()
-        .split(/\n\s*\n/);
+        .split(/\n\s*\n/)
+        .forEach(text => {
+            const paragraph = document.createElement("p");
+            paragraph.textContent = text.trim();
+            if (paragraph.textContent) summary.append(paragraph);
+        });
 
-
-    paragraphs.forEach(text => {
-
-        const paragraph = document.createElement("p");
-
-        paragraph.textContent = text.trim();
-
-        if (paragraph.textContent) {
-
-            summary.append(paragraph);
-
-        }
-
-    });
-
-
-    container.append(
-        meta,
-        description,
-        heading,
-        summary
-    );
-
-
-    // Dokumen lampiran (opsional)
+    container.append(meta, description, heading, summary);
 
     if (material.file) {
-
         const fileHeading = document.createElement("h3");
-
         fileHeading.textContent = "Dokumen Lampiran";
 
-
         const fileLink = document.createElement("a");
-
         fileLink.className = "detail-file";
-
         fileLink.href = material.file;
-
         fileLink.target = "_blank";
-
         fileLink.rel = "noopener noreferrer";
-
         fileLink.textContent = "📎 Buka Dokumen";
 
-
         container.append(fileHeading, fileLink);
-
     }
-
 
     openModal("detailModal");
-
 }
-
-
-// =====================================
-// 9. MODAL
-// =====================================
 
 function openModal(id) {
-
-    const modal = $(id);
-
-    modal.classList.add("show");
-
+    $(id).classList.add("show");
     document.body.style.overflow = "hidden";
-
 }
-
 
 function closeModal(id) {
-
     const modal = $(id);
+    if (!modal.classList.contains("show")) return;
 
-    modal.classList.remove("show");
+    modal.classList.add("closing");
 
-    document.body.style.overflow = "";
-
+    setTimeout(() => {
+        modal.classList.remove("show", "closing");
+        document.body.style.overflow = "";
+    }, 220);
 }
 
-
-// Tombol tutup modal
-
-$("closeDetail").addEventListener("click", () => {
-
-    closeModal("detailModal");
-
-});
-
-
-// Tutup modal ketika klik di luar konten
+$("closeDetail").addEventListener("click", () => closeModal("detailModal"));
 
 $("detailModal").addEventListener("click", event => {
-
-    if (event.target === $("detailModal")) {
-
-        closeModal("detailModal");
-
-    }
-
+    if (event.target === $("detailModal")) closeModal("detailModal");
 });
-
-
-// Tutup modal menggunakan tombol ESC
 
 document.addEventListener("keydown", event => {
-
     if (event.key === "Escape") {
-
         closeModal("detailModal");
-
         closeSidebar();
-
     }
-
 });
 
-
-// =====================================
-// 10. NAVIGATION
-// =====================================
+const pageTitles = {
+    home: "Home",
+    profile: "Profil",
+    archive: "Arsip Rangkuman"
+};
 
 function showPage(page) {
-
-    const target = $(page);
-
-    if (!target) return;
-
-
-    // Nonaktifkan seluruh halaman
+    if (!$(page) || !pageTitles[page]) page = "home";
 
     document.querySelectorAll(".page").forEach(item => {
-
-        item.classList.remove("active");
-
+        item.classList.toggle("active", item.id === page);
     });
-
-
-    // Aktifkan halaman tujuan
-
-    target.classList.add("active");
-
-
-    // Update menu aktif
 
     document.querySelectorAll(".nav-link").forEach(link => {
-
-        link.classList.toggle(
-            "active",
-            link.dataset.page === page
-        );
-
+        link.classList.toggle("active", link.dataset.page === page);
     });
-
-
-    // Update breadcrumb
-
-    $("breadcrumb").textContent =
-        page === "profile" ? "Profil" : "Arsip Rangkuman";
-
-
-    // Tutup sidebar mobile
 
     closeSidebar();
-
-
-    // Kembali ke bagian atas
-
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-    });
-
+    window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
-
-// Event navigasi
-
-document.querySelectorAll(".nav-link").forEach(link => {
-
-    link.addEventListener("click", event => {
-
+document.querySelectorAll("[data-page]").forEach(el => {
+    el.addEventListener("click", event => {
         event.preventDefault();
-
-        showPage(link.dataset.page);
-
+        const page = el.dataset.page;
+        history.pushState(null, "", "#" + page);
+        showPage(page);
     });
-
 });
 
-
-// =====================================
-// 11. MOBILE SIDEBAR
-// =====================================
+window.addEventListener("hashchange", () => {
+    showPage(location.hash.slice(1));
+});
 
 const sidebar = $("sidebar");
-
 const menuToggle = $("menuToggle");
-
 const sidebarOverlay = $("sidebarOverlay");
 
-
 function toggleSidebar() {
-
     const isOpen = sidebar.classList.toggle("open");
-
     sidebarOverlay.classList.toggle("show", isOpen);
-
-    menuToggle.setAttribute(
-        "aria-expanded",
-        String(isOpen)
-    );
-
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
     menuToggle.textContent = isOpen ? "✕" : "☰";
-
-    document.body.style.overflow =
-        isOpen ? "hidden" : "";
-
 }
-
 
 function closeSidebar() {
-
     sidebar.classList.remove("open");
-
     sidebarOverlay.classList.remove("show");
-
     menuToggle.setAttribute("aria-expanded", "false");
-
     menuToggle.textContent = "☰";
-
-    document.body.style.overflow = "";
-
 }
-
 
 menuToggle.addEventListener("click", toggleSidebar);
-
-
 sidebarOverlay.addEventListener("click", closeSidebar);
 
-
-// =====================================
-// 12. INITIALIZATION
-// =====================================
-
 function init() {
-
     renderProfile();
-
     renderCourse();
-
     renderMaterials();
-
-    showPage("profile");
-
+    showPage(location.hash.slice(1) || "home");
 }
-
 
 init();
