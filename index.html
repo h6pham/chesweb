@@ -3,335 +3,173 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="theme-color" content="#211f1c">
-    <meta name="description" content="CHES - Arsip Rangkuman Cyberpreneurship">
-
-    <title>ches website</title>
-
+    <meta name="theme-color" content="#0e9bb5">
+    <meta name="description" content="CHES - Personal Home and Cyberpreneurship Study Archive">
+    <title>ches web</title>
     <link rel="icon" type="image/png" href="assets/ches-logo.png">
-    <link rel="stylesheet" href="style.css?v=3">
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Barlow+Condensed:wght@500;600;700;800;900&family=Special+Elite&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=7">
 </head>
-
 <body>
 
-<div class="app">
+<div class="bg" aria-hidden="true"></div>
 
-    <!-- SIDEBAR -->
-    <aside class="sidebar" id="sidebar">
+<header class="topbar">
+    <a href="#home" class="brand" data-page="home">
+        <span class="brand-icon">C</span>
+        <span class="brand-name">CHES</span>
+    </a>
 
-        <div class="brand">
-            <div class="brand-icon">C</div>
+    <nav class="topnav" id="sidebar" aria-label="Menu utama">
+        <a href="#home" class="nav-link active" data-page="home">Home</a>
+        <a href="#profile" class="nav-link" data-page="profile">Profil</a>
+        <a href="#archive" class="nav-link" data-page="archive">Arsip Rangkuman</a>
+    </nav>
 
-            <div>
-                <h2>CHES</h2>
-                <span>For Cyberpreneurship</span>
-            </div>
-        </div>
-
-        <div class="nav-label">MENU UTAMA</div>
-
-        <nav>
-            <a href="#profile" class="nav-link active" data-page="profile">
-                <span>♙</span>
-                Profil
+    <div class="topbar-right">
+        <div class="marketplace-links">
+            <a href="https://shopee.co.id/roofair" class="marketplace-link" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi Shopee">
+                <img src="assets/shopee-logo.svg" alt="Shopee">
             </a>
-
-            <a href="#archive" class="nav-link" data-page="archive">
-                <span>▤</span>
-                Arsip Rangkuman
+            <a href="https://www.tokopedia.com/roofairofficial" class="marketplace-link" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi Tokopedia">
+                <img src="assets/tokped-logo.png" alt="Tokopedia">
             </a>
-        </nav>
-
-        <div class="sidebar-bottom">
-
-            <div class="sidebar-info">
-                <div class="info-icon">✦</div>
-
-                <div>
-                    <strong>CHES Workspace</strong>
-                    <small>Personal learning archive</small>
-                </div>
-            </div>
-
-            <div class="sidebar-footer">
-                © 2026 CHES
-            </div>
-
         </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    </div>
+</header>
 
-    </aside>
-
-
-    <!-- MAIN CONTENT -->
-    <main class="main-content">
-
-        <!-- TOPBAR -->
-        <header class="topbar">
-
-            <button
-                class="menu-toggle"
-                id="menuToggle"
-                aria-label="Buka menu"
-                aria-expanded="false"
-            >
-                ☰
-            </button>
-
-            <div class="breadcrumb">
-                CHES / <strong id="breadcrumb">Profil</strong>
-            </div>
-
-            <!-- LOGO MARKETPLACE -->
-            <div class="marketplace-links">
-
-                <a
-                    href="https://shopee.co.id/roofair"
-                    class="marketplace-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Kunjungi Shopee"
-                >
-                    <img src="assets/shopee-logo.png" alt="Shopee">
-                </a>
-
-                <a
-                    href="https://www.tokopedia.com/roofairofficial"
-                    class="marketplace-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Kunjungi Tokopedia"
-                >
-                    <img src="assets/tokped-logo.png" alt="Tokopedia">
-                </a>
-
-            </div>
-
-        </header>
-
-
-        <div class="content">
-
-            <!-- ====================== -->
-            <!-- PROFILE PAGE -->
-            <!-- ====================== -->
-
-            <section class="page active" id="profile">
-
-                <div class="page-heading">
-                    <span class="eyebrow">PERSONAL INFORMATION</span>
-
-                    <h1>My Profile</h1>
-
-                    <p>
-                        Informasi pribadi dan identitas akademik.
-                    </p>
-                </div>
-
-
-                <div class="profile-card">
-
-                    <div class="profile-cover"></div>
-
-                    <div class="profile-body">
-
-                        <img
-                            src="assets/profile.jpg"
-                            alt="Foto profil"
-                            class="profile-avatar"
-                            id="profilePhoto"
-                        >
-
-                        <div class="profile-name">
-
-                            <h2 id="profileDisplayName">
-                                Your Name
-                            </h2>
-
-                            <p>Mahasiswa</p>
-
-                        </div>
-
-
-                        <div class="profile-details">
-
-                            <div class="detail-item">
-                                <span>Nama Lengkap</span>
-                                <strong id="profileName">-</strong>
-                            </div>
-
-                            <div class="detail-item">
-                                <span>NIM</span>
-                                <strong id="profileNim">-</strong>
-                            </div>
-
-                            <div class="detail-item">
-                                <span>Universitas</span>
-                                <strong id="profileUniversity">-</strong>
-                            </div>
-
-                            <div class="detail-item">
-                                <span>Program Studi</span>
-                                <strong id="profileMajor">-</strong>
-                            </div>
-
-                            <div class="detail-item">
-                                <span>Email</span>
-                                <strong id="profileEmail">-</strong>
-                            </div>
-
-                            <div class="detail-item">
-                                <span>Deskripsi</span>
-                                <strong id="profileBio">
-                                    Belum ada deskripsi.
-                                </strong>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </section>
-
-
-            <!-- ====================== -->
-            <!-- ARCHIVE PAGE -->
-            <!-- ====================== -->
-
-            <section class="page" id="archive">
-
-                <div class="page-heading">
-
-                    <span class="eyebrow">ACADEMIC DOCUMENTATION</span>
-
-                    <h1>Arsip Rangkuman</h1>
-
-                    <p>
-                        Kumpulan rangkuman materi perkuliahan Cyberpreneurship.
-                    </p>
-
-                </div>
-
-
-                <!-- COURSE INFORMATION -->
-                <div class="course-header">
-
-                    <div class="course-header-icon">
-                        📚
-                    </div>
-
-                    <div class="course-header-info">
-
-                        <span class="eyebrow">MY COURSE</span>
-
-                        <h2 id="courseTitle">
-                            Cyberpreneurship
-                        </h2>
-
-                        <p id="courseLecturer">
-                            Materi Perkuliahan
-                        </p>
-
-                    </div>
-
-                    <div class="course-status">
-                        ARSIP
-                    </div>
-
-                </div>
-
-
-                <!-- ARCHIVE STATISTICS -->
-                <div class="archive-summary">
-
-                    <div>
-                        <span>Total Rangkuman</span>
-                        <h2 id="totalMaterials">0</h2>
-                    </div>
-
-                    <div>
-                        <span>Pertemuan</span>
-                        <h2>01 - 16</h2>
-                    </div>
-
-                    <div>
-                        <span>Status</span>
-                        <h2 class="readonly-label">READ ONLY</h2>
-                    </div>
-
-                </div>
-
-
-                <!-- MATERIAL LIST -->
-                <div class="materials-heading">
-
-                    <div>
-                        <h2>Daftar Materi</h2>
-
-                        <p>
-                            Pilih materi untuk membaca rangkumannya.
-                        </p>
-                    </div>
-
-                </div>
-
-
-                <div class="materials-list" id="materialsList">
-
-                    <!-- Diisi otomatis oleh script.js -->
-
-                </div>
-
-            </section>
-
-        </div>
-
-    </main>
-
-</div>
-
-
-<!-- MOBILE SIDEBAR OVERLAY -->
 <div class="sidebar-overlay" id="sidebarOverlay"></div>
 
+<main class="content">
 
-<!-- DETAIL RANGKUMAN MODAL -->
-<div class="modal-overlay" id="detailModal">
-
-    <div class="modal detail-modal">
-
-        <div class="modal-header">
-
-            <div>
-                <span class="eyebrow">MATERIAL DETAILS</span>
-                <h2 id="detailTitle">Detail Materi</h2>
-            </div>
-
-            <button
-                class="close-modal"
-                id="closeDetail"
-                aria-label="Tutup"
-            >
-                ✕
-            </button>
-
+    <section class="page active" id="home">
+        <div class="hero">
+            <h1>Selamat datang di Ches Web!</h1>
+            <p>Web ini saya buat untuk kalian bisa mengenal saya lebih dekat, terhubung melalui media sosial, dan mengakses arsip rangkuman materi Cyberpreneurship.</p>
+            <span class="hero-tag">✦ MAHASISWA • EDITOR • WEB DESIGNER</span>
         </div>
 
+        <div class="section-head">
+            <span class="eyebrow">LET'S CONNECT</span>
+            <h2>Social Media</h2>
+            <p>Temukan dan hubungi saya melalui media sosial.</p>
+        </div>
+
+        <div class="social-grid">
+            <a href="https://wa.me/6287872529167" class="social-card whatsapp" target="_blank" rel="noopener noreferrer">
+                <div class="social-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88zM20.52 3.45A11.8 11.8 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.41z"/></svg>
+                </div>
+                <div class="social-info"><h3>WhatsApp</h3><p>Ayo, ngobrol bareng!</p></div>
+                <span class="social-arrow">↗</span>
+            </a>
+
+            <a href="https://www.instagram.com/fallsyrf/" class="social-card instagram" target="_blank" rel="noopener noreferrer">
+                <div class="social-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+                </div>
+                <div class="social-info"><h3>Instagram</h3><p>Follow for my daily updates.</p></div>
+                <span class="social-arrow">↗</span>
+            </a>
+
+            <a href="https://www.tiktok.com/@doremsch129" class="social-card tiktok" target="_blank" rel="noopener noreferrer">
+                <div class="social-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.3 0 .59.05.86.13V9.4a6.33 6.33 0 0 0-.86-.06 6.34 6.34 0 0 0-5.3 9.84 6.34 6.34 0 0 0 11.64-3.51V8.73a8.19 8.19 0 0 0 4.77 1.52V6.82a4.84 4.84 0 0 1-1.0-.13z"/></svg>
+                </div>
+                <div class="social-info"><h3>TikTok</h3><p>Follow dan tonton video terbaru saya.</p></div>
+                <span class="social-arrow">↗</span>
+            </a>
+        </div>
+
+        <div class="section-head">
+            <span class="eyebrow">QUICK ACCESS</span>
+            <h2>Explore CHES</h2>
+            <p>Akses halaman website dengan cepat.</p>
+        </div>
+
+        <div class="shortcut-grid">
+            <a href="#profile" class="shortcut-card" data-page="profile">
+                <span class="shortcut-icon">♙</span>
+                <div><h3>Profil Saya</h3><p>Lihat informasi pribadi saya.</p></div>
+                <span class="social-arrow">↗</span>
+            </a>
+            <a href="#archive" class="shortcut-card" data-page="archive">
+                <span class="shortcut-icon">▤</span>
+                <div><h3>Arsip Rangkuman</h3><p>Lihat kumpulan rangkuman materi.</p></div>
+                <span class="social-arrow">↗</span>
+            </a>
+        </div>
+    </section>
+
+    <section class="page" id="profile">
+        <div class="page-heading">
+            <h1>Profil Saya</h1>
+            <p>Informasi pribadi dan identitas akademik.</p>
+        </div>
+
+        <div class="profile-card">
+            <div class="profile-cover"></div>
+            <div class="profile-body">
+                <img src="assets/my foto.jpg" alt="Foto profil" class="profile-avatar" id="profilePhoto">
+                <div class="profile-name">
+                    <h2 id="profileDisplayName">Your Name</h2>
+                    <p>Mahasiswa</p>
+                </div>
+                <div class="profile-details">
+                    <div class="detail-item"><span>Nama Lengkap</span><strong id="profileName">-</strong></div>
+                    <div class="detail-item"><span>NIM</span><strong id="profileNim">-</strong></div>
+                    <div class="detail-item"><span>Universitas</span><strong id="profileUniversity">-</strong></div>
+                    <div class="detail-item"><span>Program Studi</span><strong id="profileMajor">-</strong></div>
+                    <div class="detail-item"><span>Email</span><strong id="profileEmail">-</strong></div>
+                    <div class="detail-item"><span>Bio</span><strong id="profileBio">Belum ada deskripsi.</strong></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="page" id="archive">
+        <div class="page-heading">
+            <h1>Arsip Rangkuman</h1>
+            <p>Kumpulan rangkuman materi perkuliahan Cyberpreneurship.</p>
+        </div>
+
+        <div class="course-header">
+            <div class="course-header-icon">📚</div>
+            <div class="course-header-info">
+                <h2 id="courseTitle">Cyberpreneurship</h2>
+                <p id="courseLecturer">Materi Perkuliahan</p>
+            </div>
+            <div class="course-status">Arsip</div>
+        </div>
+
+        <div class="archive-summary">
+            <div><span>Total Rangkuman</span><h2 id="totalMaterials">0</h2></div>
+            <div><span>Pertemuan</span><h2>01 - 16</h2></div>
+            <div><span>Status</span><h2 class="readonly-label">Read only</h2></div>
+        </div>
+
+        <div class="section-head">
+            <h2>Daftar Materi</h2>
+            <p>Pilih materi untuk membaca rangkumannya.</p>
+        </div>
+
+        <div class="materials-list" id="materialsList"></div>
+    </section>
+</main>
+
+<div class="modal-overlay" id="detailModal">
+    <div class="modal detail-modal">
+        <div class="modal-header">
+            <h2 id="detailTitle">Detail Materi</h2>
+            <button class="close-modal" id="closeDetail" aria-label="Tutup">✕</button>
+        </div>
         <div id="detailContent" class="detail-content"></div>
-
     </div>
-
 </div>
 
-
 <script src="script.js" defer></script>
-
 </body>
 </html>
